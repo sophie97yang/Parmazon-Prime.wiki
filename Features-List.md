@@ -24,8 +24,10 @@
 ## Reviews
 - All Users should be able to view all reviews on a Product
 - Members should be able to create a review for a Product only if they have purchased the product [BONUS: only if they have spent $50 as per community guidelines]
+- Members should have access to their reviews 
 - Members should be able to update their review for a Product only if they have purchased the product [BONNUS: only if they have spent $50 as per community guidelines]
 - Members should be able to delete their review from a Product only if they have purchased the product [BONUS: only if they have spent $50 as per community guidelines]
+- Sellers cannot leave a review on their product 
 
 ## Review Images
 - All Users should be able to view a review's image(s)
