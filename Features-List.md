@@ -8,6 +8,7 @@
 - All Users should be able to view all Products and details (Stock management and availability)
 - All Users are able to see related products (from within same category)
 - Sellers should be able to create a product
+- Sellers should be able to see their posted products
 - Sellers should be able to update their product(s) 
 - Sellers should be able to delete their product(s)
 
@@ -25,6 +26,10 @@
 - Members should be able to create a review for a Product only if they have purchased the product [BONUS: only if they have spent $50 as per community guidelines]
 - Members should be able to update their review for a Product only if they have purchased the product [BONNUS: only if they have spent $50 as per community guidelines]
 - Members should be able to delete their review from a Product only if they have purchased the product [BONUS: only if they have spent $50 as per community guidelines]
+
+## Review Images
+- All Users should be able to view a review's image(s)
+- Members should be able to upload images for a review (only if they have purchased the product)
 
 ## Shopping Cart
 - Users should be able to view all products added to their cart [Cart should persist between sessions only if user is authenticated].
