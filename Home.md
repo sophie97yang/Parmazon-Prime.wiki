@@ -1,4 +1,4 @@
-### Welcome to the Prime wiki!
+### Welcome to the Parmazon wiki!
 
 [Features List](https://github.com/sophie97yang/E-Commerce/wiki/Features-List)
 
