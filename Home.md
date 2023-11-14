@@ -1,3 +1,4 @@
-### Welcome to the E-Commerce wiki!
+### Welcome to the Prime wiki!
 
 [Features List](https://github.com/sophie97yang/E-Commerce/wiki/Features-List)
+[Database Schema](https://github.com/sophie97yang/Prime/wiki/Database-Schema)
