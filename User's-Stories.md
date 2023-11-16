@@ -18,11 +18,11 @@
 ## Login:
 
 * As a registered but unauthenticated user, I should be able to log in via the sign-in page or modal.
-* * On the login page,
-* * * I should be able to enter my email and password.
-* * * The website should log me in upon successful login and direct me to the home page "/".
-* * If invalid data is entered, 
-* * * The website should inform me and repopulate the form with validation errors for either no match, or incorrect email, so that I can try again without needing to refill forms I entered valid data into.
+  * On the login page,
+    * I should be able to enter my email and password.
+    * The website should log me in upon successful login and direct me to the home page "/".
+  * If invalid data is entered, 
+    * The website should inform me and repopulate the form with validation errors for either no match, or incorrect email, so that I can try again without needing to refill forms I entered valid data into.
 
 * As an authenticated User, I should not be able to access the signup page. I should be redirected to the home page if I try to access.
 * As an unauthenticated User, I should be able to login as a demo member or a demo seller.
