@@ -1,7 +1,7 @@
 # Users
 1. Unregistered/Unauthenticated User
 2. Authenticated User (Member)
-3. Seller 
+3. Authenticated User (Seller)
 
 ## Sign Up:
 
