@@ -332,7 +332,7 @@ Creates and returns a new product.
   * Body:
 
     ```json
-   {
+    {
       "product": {
         "id": 1,
         "seller": 1,
@@ -345,5 +345,5 @@ Creates and returns a new product.
         "images":[...],
         "available":20  
         }
-  }
+    }
     ```
