@@ -236,3 +236,36 @@ user's information.
       }
     }
     ```
+## PRODUCTS
+### Get all Products
+
+Returns all of the products 
+
+* Require Authentication: False
+* Request
+  * Method: GET
+  * URL: /api/products/all
+  * Body: none
+
+* Successful Response 
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "products": [{
+        "id": 1,
+        "seller": 1,
+        "name": "Parmesan",
+        "description": "Good for grating",
+        "price": 5.00,
+        "category":"Topping",
+        "origin":("San Diego","CA"),
+        "images":[...],
+        "reviews":[....],
+        "available":10  
+        }]
+    }
+    ```
