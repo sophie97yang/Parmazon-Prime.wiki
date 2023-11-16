@@ -272,7 +272,6 @@ Returns all of the products
     ```
 
 ### Get Product Details based on Product ID
-
 Returns Product Details
 
 * Require Authentication: False
