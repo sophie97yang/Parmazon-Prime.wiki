@@ -263,9 +263,43 @@ Returns all of the products
         "price": 5.00,
         "category":"Topping",
         "origin":("San Diego","CA"),
-        "images":[...],
-        "reviews":[....], 
+        "review_length":500,
+        "rating_total":2500,
+        "preview":www.cheeseimage.com, 
         "available":10  
         }]
+    }
+    ```
+
+### Get Product Details based on Product ID
+
+Returns Product Details
+
+* Require Authentication: False
+* Request
+  * Method: GET
+  * URL: /api/products/<int:id>
+  * Body: none
+
+* Successful Response 
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "product": {
+        "id": 1,
+        "seller": 1,
+        "name": "Parmesan",
+        "description": "Good for grating",
+        "price": 5.00,
+        "category":"Topping",
+        "origin":("San Diego","CA"),
+        "reviews":[...],
+        "images":[...],
+        "available":10  
+        }
     }
     ```
