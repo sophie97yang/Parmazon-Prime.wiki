@@ -1,1 +1,1 @@
-<img width="800" alt="Screenshot 2023-11-16 at 9 45 28 AM" src="https://github.com/sophie97yang/Parmazon-Prime/assets/129304831/5fb3cbd7-3e67-4155-9331-6ae2ce2542ec">
+<img width="733" alt="Screenshot 2023-11-16 at 2 20 55 PM" src="https://github.com/sophie97yang/Parmazon-Prime/assets/129304831/84e952ab-74af-4c37-84c4-02a84800cafd">
