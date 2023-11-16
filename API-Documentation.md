@@ -261,8 +261,7 @@ Returns all of the products
         "name": "Parmesan",
         "description": "Good for grating",
         "price": 5.00,
-        "category":"Topping",
-        "origin":("San Diego","CA"),"images":[...],"reviews":[....], "available":10  
+        "category":"Topping","origin":("San Diego","CA"),"images":[...],"reviews":[....], "available":10  
         }]
     }
     ```
