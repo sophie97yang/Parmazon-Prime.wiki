@@ -302,3 +302,48 @@ Returns Product Details
         }
     }
     ```
+
+### Create a Product
+
+Creates and returns a new product.
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /api/products/new
+  * Headers:
+    * Content-Type: _______
+  * Body:
+    ```json
+    {
+      "name": "Mozzarella",
+      "description": "Melty melty cheese",
+      "category": "Pizza",
+      "price": 10.00
+      "available": 20
+    }
+    ```
+    The category property should only allow ...
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: 
+  * Body:
+
+    ```json
+   {
+      "product": {
+        "id": 1,
+        "seller": 1,
+        "name": "Mozzarella",
+        "description": "Melty melty cheese",
+        "price": 10.00,
+        "category":"Pizza",
+        "origin":("San Diego","CA"),
+        "reviews":[...],
+        "images":[...],
+        "available":20  
+        }
+  }
+    ```
