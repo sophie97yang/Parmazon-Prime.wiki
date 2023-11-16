@@ -4,4 +4,4 @@
 
 [Database Schema](https://github.com/sophie97yang/Prime/wiki/Database-Schema)
 
-[User Stories] (https://github.com/sophie97yang/Parmazon-Prime/wiki/User's-Stories)
+[User Stories](https://github.com/sophie97yang/Parmazon-Prime/wiki/User's-Stories)
