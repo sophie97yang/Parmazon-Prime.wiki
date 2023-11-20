@@ -347,3 +347,114 @@ Creates and returns a new product.
         }
     }
     ```
+## Wishlist
+
+### Get Wishlist
+
+Returns the current user's wishlist.
+
+* Require authentication: True
+* Request
+  * Method: GET
+  * URL: /api/wishlist/current
+  * Body: None
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+      "wishlist": [
+        {
+          "id": 1,
+          "name": "Parmesan",
+          "description": "Good for grating",
+          "price": 5.00,
+          "category": "Topping"
+          // ... other product fields
+        }
+        // ... other products in wishlist
+      ]
+    }
+    ```
+
+### Add to Wishlist
+
+Adds a product to the current user's wishlist.
+
+* Require authentication: True
+* Request
+  * Method: POST
+  * URL: /api/wishlist/add/<int:id>
+  * Body: None
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+      "message": "Item added to wishlist"
+    }
+    ```
+* Error Response: Item Already Exists
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+      "message": "Item already exists in wishlist"
+    }
+    ```
+* Error Response: Product Not Found
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+      "message": "Product not found"
+    }
+    ```
+
+### Remove from Wishlist
+
+Removes a product from the current user's wishlist.
+
+* Require authentication: True
+* Request
+  * Method: DELETE
+  * URL: /api/wishlist/remove/<int:id>
+  * Body: None
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+      "message": "Item removed from wishlist"
+    }
+    ```
+* Error Response: Product Not Found
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+      "message": "Product not found"
+    }
+    ```
+* Error Response: Item Not in Wishlist
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+      "message": "Item not in wishlist"
+    }
+    ```
