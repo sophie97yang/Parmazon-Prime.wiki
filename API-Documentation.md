@@ -363,7 +363,7 @@ Returns the current user's wishlist.
   * Headers:
     * Content-Type: application/json
   * Body:
-    ```
+    ```json
     {
       "wishlist": [
         {
@@ -393,7 +393,7 @@ Adds a product to the current user's wishlist.
   * Headers:
     * Content-Type: application/json
   * Body:
-    ```
+    ```json
     {
       "message": "Item added to wishlist"
     }
@@ -403,7 +403,7 @@ Adds a product to the current user's wishlist.
   * Headers:
     * Content-Type: application/json
   * Body:
-    ```
+    ```json
     {
       "message": "Item already exists in wishlist"
     }
@@ -413,7 +413,7 @@ Adds a product to the current user's wishlist.
   * Headers:
     * Content-Type: application/json
   * Body:
-    ```
+    ```json
     {
       "message": "Product not found"
     }
@@ -433,7 +433,7 @@ Removes a product from the current user's wishlist.
   * Headers:
     * Content-Type: application/json
   * Body:
-    ```
+    ```json
     {
       "message": "Item removed from wishlist"
     }
@@ -443,7 +443,7 @@ Removes a product from the current user's wishlist.
   * Headers:
     * Content-Type: application/json
   * Body:
-    ```
+    ```json
     {
       "message": "Product not found"
     }
@@ -453,7 +453,7 @@ Removes a product from the current user's wishlist.
   * Headers:
     * Content-Type: application/json
   * Body:
-    ```
+    ```json
     {
       "message": "Item not in wishlist"
     }
